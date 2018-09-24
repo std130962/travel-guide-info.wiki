@@ -63,6 +63,6 @@ https://www.slimframework.com/docs/v3/start/web-servers.html
 
 Δώστε τα δικαιώματα των αρχείων στον web server.
 
-`sudo chown -R "$USER":www-data /webdirectory`
+`sudo chown -R "$USER":www-data /var/www/travel-guide-api`
 
-`sudo chmod -R 0755 /webdirectory`
+`sudo chmod -R 0755 /var/www/travel-guide-api`
