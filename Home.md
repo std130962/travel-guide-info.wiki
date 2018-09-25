@@ -1,7 +1,7 @@
-This wiki has been developed complementary and supportively to the thesis with title 
+Το wiki αυτό έχει αναπτυχθεί συμπληρωματικά και υποστηρικτικά για την διπλωματική εργασία "Σχεδιασμός και ανάπτυξη λογισμικού ηλεκτρονικής περιήγησης με τεχνολογίες φορητών συσκευών για τουριστικούς χώρους ενδιαφέροντος"
 
-The diploma thesis is about the creation of a hybrid application for portable devices and the corresponding web api for the data.
+Η διπλωματική εργασία διαπραγματεύεται την δημιουργία μια υβριδικής εφαρμογής για φορητές συσκευές και το αντίστοιχο web api για την ανταλλαγή των δεδομένων.
 
-The subject of the application is a tourist guide of Syros island but in addition the application and the web api design has been made in such a way that it is possible to easily modify and create cloned tourist guides applications for different sites.
+Το θέμα της εφαρμογής είναι ένας τουριστικός οδηγός της Σύρου, αλλά παράλληλα η σχεδίαση της εφαρμογής και του web api έχει σχεδιαστεί με τέτοιο τρόπο ώστε να είναι δυνατή η εύκολη τροποποίηση και η δημιουργία κλωνοποιημένων εφαρμογών, τουριστικών οδηγών, διαφορετικών τοποθεσιών.
 
-Additionally, the application during its use, collects anonymized geospatial data that could be used for statistical use cases or potential extensions.
+Επιπρόσθετα η εφαρμογή συγκεντρώνει ανωνυμοποιημένα γεωχωρικά δεδομένα κατά τη διάρκεια της χρήσης της, τα οποία θα μπορούσαν να χρησιμοποιηθούν για στατιστικές μελέτες χρήσης ή πιθανές προεκτάσεις.
