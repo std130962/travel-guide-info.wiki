@@ -9,4 +9,5 @@
 
 **English**
 
+* [**Home**](https://github.com/std130962/travel-guide-info/wiki)
 * [**Abstract**](https://github.com/std130962/travel-guide-info/wiki/Abstract)
