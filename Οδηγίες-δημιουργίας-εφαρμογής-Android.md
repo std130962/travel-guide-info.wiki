@@ -23,7 +23,7 @@ $ cordova plugin add cordova-plugin-statusbar
 ```
 Κατεβάστε όλα τα αρχεία από το αποθετήριο https://github.com/std130962/travel-guide-app και αντιγράψτε τα στον φάκελο www που βρίσκεται μέσα στο φάκελο travel-guide-app που δημιουργήθηκε πριν αντικαθιστώντας τα αρχεία που δημιουργήθηκαν από το Cordova σαν δείγμα.
 
-Εκτελέστε την εντολή prepere
+Εκτελέστε την εντολή prepare
 
 `$ cordova prepare`
 
