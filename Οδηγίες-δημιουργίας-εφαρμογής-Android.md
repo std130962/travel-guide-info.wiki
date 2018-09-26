@@ -1,5 +1,5 @@
-Εγκαταστήστε το Cordova CLI και τα προαπαιτούμενα (Node.js, Git) όπως περιγράφεται στην τεκμηρίωση του Cordova
-https://github.com/std130962/travel-guide-info/wiki/%CE%9A%CF%8E%CE%B4%CE%B9%CE%BA%CE%B1%CF%82-%CE%BA%CE%B1%CE%B9-downloads
+Εγκαταστήστε το Cordova CLI και τα προαπαιτούμενα (JDK, Gradle, Android SDK, Android Studio, Node.js, Git) όπως περιγράφεται στην τεκμηρίωση του Cordova για την πλατφόρμα του Android.
+https://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html
 
 Δημιουργήστε τη δομή του project
 
