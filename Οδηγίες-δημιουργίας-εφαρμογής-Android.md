@@ -25,13 +25,13 @@ $ cordova plugin add cordova-plugin-statusbar
 
 Εκτελέστε την εντολή prepere
 
-$ cordova prepare
+`$ cordova prepare`
 
 Εκτελέστε την εντολή build
 
-$ cordova build android
+`$ cordova build android`
 
-Αν υπάρχει εξοικείωση με το Android Studio μετά την εντολή cordova prepare μπορείτε να ανοίξετε το Android project που έχει δημιουργηθεί στο φάκελο `travel-guides-app/platforms/android` και να τρέξετε την εφαρμογή στον emulator ή τη συσκευή σας μέσω του Android Studio.
+Αν υπάρχει εξοικείωση με το Android Studio μετά την εντολή cordova prepare μπορείτε να ανοίξετε το Android project που έχει δημιουργηθεί στο φάκελο `travel-guide-app/platforms/android` και να τρέξετε την εφαρμογή στον emulator ή τη συσκευή σας μέσω του Android Studio.
 
 
 
