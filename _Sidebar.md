@@ -15,3 +15,4 @@
 
 * [**Home**](https://github.com/std130962/travel-guide-info/wiki/English-Home)
 * [**Abstract**](https://github.com/std130962/travel-guide-info/wiki/Abstract)
+* [**Screenshots**](https://github.com/std130962/travel-guide-info/wiki/Screeshots)
